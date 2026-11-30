@@ -5,6 +5,13 @@
  * 注意逗号别漏掉！ */
 window.POSTS = [
   {
+    slug: "广重36号",
+    title: "广重36号",
+    date: "2026-11-22",
+    excerpt: "�������",
+    tags: ["龥煡鏈", "｣瑙彲嶅涓", "亱欐鐣"],
+  },
+  {
     slug: "无意识EScape",
     title: "无意识EScape",
     date: "2026-11-11",
