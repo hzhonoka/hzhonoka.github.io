@@ -4,20 +4,20 @@
  * 技术笔记请用 data/tech.js + tech-posts/，学习记录用 data/study.js + study-posts/。
  * 注意逗号别漏掉！ */
 window.POSTS = [
-  {
-    slug: "可能与久远寺真昼有关",
-    title: "可能与久远寺真昼有关",
-    date: "2026-11-30",
-    excerpt: "",
-    tags: ["", "", ""],
-  },
-  {
-    slug: "广重36号",
-    title: "广重36号",
-    date: "2026-11-22",
-    excerpt: "�������",
-    tags: ["龥煡鏈", "｣瑙彲嶅涓", "亱欐鐣"],
-  },
+  // {
+  //   slug: "可能与久远寺真昼有关",
+  //   title: "可能与久远寺真昼有关",
+  //   date: "2026-11-30",
+  //   excerpt: "",
+  //   tags: ["", "", ""],
+  // },
+  // {
+  //   slug: "广重36号",
+  //   title: "广重36号",
+  //   date: "2026-11-22",
+  //   excerpt: "�������",
+  //   tags: ["龥煡鏈", "｣瑙彲嶅涓", "亱欐鐣"],
+  // },
   {
     slug: "无意识EScape",
     title: "无意识EScape",
